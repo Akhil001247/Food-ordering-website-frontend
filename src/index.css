@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ========= Global Styles ========= */
+
+/* Light & Dark backgrounds */
+body {
+  @apply bg-gray-50 dark:bg-gray-100 text-gray-900 dark:text-gray-100 antialiased transition-colors duration-300;
+  font-family: 'Poppins', sans-serif;
+}
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+/* Brand color */
+:root {
+  --brand: #f59e0b; /* amber-500 */
+  --brand-dark: #d97706; /* amber-600 */
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  @apply font-bold text-gray-900 dark:text-amber-600;
+}
+
+/* Buttons */
+.btn {
+  @apply px-4 py-2 rounded-full font-semibold transition-colors duration-200;
+}
+.btn-primary {
+  @apply bg-amber-400 hover:bg-amber-500 text-black;
+}
+.btn-outline {
+  @apply border border-gray-300 hover:bg-gray-100 
+         dark:border-gray-700 dark:hover:bg-gray-800;
+}
+
+/* Inputs */
+input, textarea, select {
+  @apply border border-gray-300 rounded-md p-2 
+         focus:outline-none focus:ring-2 focus:ring-amber-400;
+}
+.dark input, 
+.dark textarea, 
+.dark select {
+  @apply border-gray-700 bg-gray-800 text-white;
+}
+
+/* Card */
+.card {
+  @apply bg-white dark:bg-gray-800 rounded-2xl shadow p-4 transition-colors duration-300;
+}
+
